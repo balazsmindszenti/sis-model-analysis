@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.integrate import solve_ivp
 
-from sis_models.analysis.sis_model_params import SISModelParams
+from sis_models.model.sis_model_params import SISModelParams
 
 
 class SISQuantAnalyzer:

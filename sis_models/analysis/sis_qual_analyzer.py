@@ -1,6 +1,6 @@
 import numpy as np
 
-from sis_models.analysis.sis_model_params import SISModelParams
+from sis_models.model.sis_model_params import SISModelParams
 
 
 class SISQualAnalyzer:
